@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Meri future wife jii ❤️</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: #fff0f5;
+    color: #6b183b;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+button {
+    border: none;
+    background: #e75480;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 12px;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    background: #c93468;
+}
+
+.hero {
+    background: linear-gradient(135deg, #ffd1dc, #ff9eb5, #f8c8dc);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+.gallery {
+    background: #fff0f5;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    max-width: 750px;
+    margin-top: 25px;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d87b9c55;
+    transition: .4s;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.03);
+}
+
+.timeline {
+    background: linear-gradient(135deg, #ffe0e9, #fff5f8);
+}
+
+.timeline-box {
+    max-width: 650px;
+    width: 100%;
+}
+
+.event {
+    background: white;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #d87b9c33;
+}
+
+.event h3 {
+    color: #d6336c;
+    margin-bottom: 10px;
+}
+
+.letter {
+    background: linear-gradient(135deg, #ffc1d3, #fff0f5);
+}
+
+.envelope {
+    width: min(300px, 85vw);
+    height: 190px;
+    background: #e75480;
+    position: relative;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 22px;
+    box-shadow: 0 10px 30px #ad315d55;
+}
+
+.letter-content {
+    display: none;
+    background: white;
+    max-width: 650px;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 30px;
+    line-height: 1.9;
+    box-shadow: 0 10px 30px #ad315d33;
+}
+
+.cake-section {
+    background: #fff0f5;
+}
+
+.cake {
+    font-size: 110px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.cake:hover {
+    transform: scale(1.1);
+}
+
+.secret {
+    background: linear-gradient(135deg, #ffb6c9, #ffe5ec);
+}
+
+.secret-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.secret-box input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #f2a0bb;
+    border-radius: 10px;
+    margin: 15px 0;
+    font-size: 16px;
+    text-align: center;
+}
+
+#secretMessage {
+    display: none;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+.final {
+    background: linear-gradient(135deg, #e75480, #a91d50);
+    color: white;
+}
+
+.final p {
+    max-width: 650px;
+}
+
+footer {
+    background: #6b183b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.music-control {
+    position: fixed;
+    right: 15px;
+    top: 15px;
+    z-index: 1000;
+    background: #e75480;
+    border-radius: 50px;
+    padding: 12px 16px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.petals {
+    position: fixed;
+    top: -30px;
+    z-index: 5;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:600px) {
+    section {
+        padding: 55px 16px;
+    }
+
+    .photo-grid img {
+        height: 190px;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="music/birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="music-control" onclick="toggleMusic()" id="musicButton">
+    🎵 Music
+</div>
+
+<!-- WELCOME SCREEN -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">A special day for someone very special 👀🫶🏻</p>
+
+        <h1>Happy Birthday<br>Neeya ❤️</h1>
+
+        <p>
+            To my Baby, 
+            Today is all about you and the happiness you bring into my life.
+        </p>
+
+        <button onclick="startExperience()">
+            Open Your Surprise baby 💗
+        </button>
+    </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="gallery" id="gallery">
+    <h2>My Favourite Person 📸</h2>
+
+    <p>Every picture has a beautiful memory attached to it.</p>
+
+    <div class="photo-grid">
+        <img src="photos/neeya-01.jpg" alt="Neeya memory 1" loading="lazy">
+        <img src="photos/neeya-02.jpg" alt="Neeya memory 2" loading="lazy">
+        <img src="photos/neeya-03.jpg" alt="Neeya memory 3" loading="lazy">
+        <img src="photos/neeya-04.jpg" alt="Neeya memory 4" loading="lazy">
+        <img src="photos/neeya-05.jpg" alt="Neeya memory 5" loading="lazy">
+        <img src="photos/neeya-06.jpg" alt="Neeya memory 6" loading="lazy">
+        <img src="photos/neeya-07.jpg" alt="Neeya memory 7" loading="lazy">
+        <img src="photos/neeya-08.jpg" alt="Neeya memory 8" loading="lazy">
+        <img src="photos/neeya-09.jpg" alt="Neeya memory 9" loading="lazy">
+        <img src="photos/neeya-10.jpg" alt="Neeya memory 10" loading="lazy">
+    </div>
+</section>
+
+<!-- RELATIONSHIP TIMELINE -->
+<section class="timeline" id="timeline">
+    <h2>Our Little Story 💞</h2>
+
+    <div class="timeline-box">
+
+        <div class="event">
+            <h3>27 January 2026 ❤️</h3>
+            <p>
+                The beginning of our relationship.
+                A special date that became an important part of my life.
+            </p>
+        </div>
+
+        <div class="event">
+            <h3>Our Beautiful Memories 🌷</h3>
+            <p>
+                Every conversation, every laugh and every little moment
+                has become a memory worth keeping.
+            </p>
+        </div>
+
+        <div class="event">
+            <h3>Today – Your Birthday 🎂</h3>
+            <p>
+                Today I will also celebrate your birthday.
+                I hope your day is filled with happiness and love.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LOVE LETTER -->
+<section class="letter" id="letter">
+    <h2>A Letter For You Miss beauty 👀🫶🏻💌</h2>
+
+    <p>There is something special waiting inside.</p>
+
+    <div class="envelope" onclick="openLetter()">
+        Tap to Open 🙈💗
+    </div>
+
+    <div class="letter-content" id="letterContent">
+        <h2>My Dear Madam ji 🥺🫶🏻❤️</h2>
+
+        <p>
+            Happy Birthday Meri Jaan 💋🫶🏻🎂.
+            From 27 January 2026, you became such a special part
+            of my life.
+            I feel lucky to have someone like you.
+            Your smile, your little talks and your presence
+            make ordinary moments feel beautiful.
+            I wish you endless happiness, success and peace.
+            May all your dreams come true.
+            Keep smiling and always remember how special you are.
+            You deserve all the beautiful things in this world.
+            Happy Birthday once again, my Neeya. ❤️
+        </p>
+    </div>
+</section>
+
+<!-- CAKE -->
+<section class="cake-section" id="cake">
+    <h2>A Birthday Cake For You My Chotu don 🎂</h2>
+
+    <p>Tap the cake to celebrate your special day!</p>
+
+    <div class="cake" onclick="celebrate()">
+        🎂
+    </div>
+
+    <p id="cakeMessage">Make a beautiful birthday wish, Neeya! 💗</p>
+</section>
+
+<!-- SECRET MESSAGE -->
+<section class="secret" id="secret">
+    <h2>A Little Secret For You 🤫</h2>
+
+    <div class="secret-box">
+        <p>Enter your special password to unlock a message.</p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter password"
+        >
+
+        <button onclick="unlockSecret()">
+            Unlock My Message 💌
+        </button>
+
+        <div id="secretMessage">
+            <h3>For My Baby ❤️</h3>
+
+            <p>
+                Neeya, you are an important part of my story.
+                Thank you for all the beautiful moments.
+                I hope we continue creating wonderful memories
+                together. Always keep smiling baccha.
+                You are truly special to me. 💗
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL SURPRISE -->
+<section class="final" id="final">
+    <h1>Happy Birthday Meri Rasmalai ❤️</h1>
+
+    <p>
+        To my Baby,
+        may this new year of your life bring you happiness,
+        beautiful opportunities and countless reasons to smile.
+        Thank you for being part of my life.
+        Here's to more beautiful memories together.
+    </p>
+
+    <h2 style="margin-top:30px;">
+        Forever Special 💖
+    </h2>
+
+    <button onclick="finalCelebration()">
+        One Last Surprise 🎉
+    </button>
+</section>
+
+<footer>
+    Made with My heart for My Janeman jii 💋🫶🏻🎂
+    <br>
+    Our story began on 27 January 2026
+</footer>
+
+<script>
+
+// MUSIC CONTROL
+let musicPlaying = false;
+
+function toggleMusic() {
+    const music = document.getElementById("bgMusic");
+    const button = document.getElementById("musicButton");
+
+    if (musicPlaying) {
+        music.pause();
+        button.innerHTML = "🎵 Music";
+        musicPlaying = false;
+    } else {
+        music.play().then(() => {
+            button.innerHTML = "⏸ Pause Music";
+            musicPlaying = true;
+        }).catch(() => {
+            alert("Please tap again to play music.");
+        });
+    }
+}
+
+// START EXPERIENCE
+function startExperience() {
+    const music = document.getElementById("bgMusic");
+
+    music.play().then(() => {
+        musicPlaying = true;
+        document.getElementById("musicButton").innerHTML = "⏸ Pause Music";
+    }).catch(() => {});
+
+    go("gallery");
+    celebrate();
+}
+
+// NAVIGATION
+function go(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// LOVE LETTER
+function openLetter() {
+    const letter = document.getElementById("letterContent");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    celebrate();
+}
+
+// CAKE CELEBRATION
+function celebrate() {
+    document.getElementById("cakeMessage").innerHTML =
+        "Happy Birthday, my baby doll! Make a beautiful wish! 💗";
+
+    confetti({
+        particleCount: 150,
+        spread: 100,
+        origin: { y: 0.6 }
+    });
+}
+
+// SECRET MESSAGE
+function unlockSecret() {
+    const password = document.getElementById("password").value
+        .trim().toLowerCase();
+
+    if (password === "Rasmalai") {
+        document.getElementById("secretMessage").style.display = "block";
+        celebrate();
+    } else {
+        alert("Oops! Try again, Baby ❤️");
+    }
+}
+
+// FINAL CELEBRATION
+function finalCelebration() {
+    const duration = 5 * 1000;
+    const end = Date.now() + duration;
+
+    (function frame() {
+        confetti({
+            particleCount: 8,
+            angle: 60,
+            spread: 60,
+            origin: { x: 0 }
+        });
+
+        confetti({
+            particleCount: 8,
+            angle: 120,
+            spread: 60,
+            origin: { x: 1 }
+        });
+
+        if (Date.now() < end) {
+            requestAnimationFrame(frame);
+        }
+    })();
+}
+
+// FLOATING ROSE PETALS
+function createPetal() {
+    const petal = document.createElement("div");
+
+    petal.className = "petals";
+    petal.innerHTML = "🌸";
+
+    petal.style.left = Math.random() * 100 + "vw";
+    petal.style.fontSize = (15 + Math.random() * 20) + "px";
+    petal.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(petal);
+
+    setTimeout(() => {
+        petal.remove();
+    }, 10000);
+}
+
+setInterval(createPetal, 700);
+
+</script>
+
+</body>
+</html>

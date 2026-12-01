@@ -1,0 +1,5 @@
+Add your MP3 file to this folder and name it exactly:
+birthday-song.mp3
+
+The website already points to music/birthday-song.mp3.
+The browser may require Neeya to tap the Music button before playback.
